@@ -1,0 +1,6 @@
+#stores list of files and folders that doesnot need to uploaded to git
+
+node_modules
+package-lock.json
+
+.env
